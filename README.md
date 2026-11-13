@@ -1,6 +1,6 @@
 # Hola, soy Elías Strizik
 
-### Analista de datos · Profesor de Matemáticas · Ciencia de Datos en formación
+### Data Engineer · Profesor de Matemáticas · Ciencia de Datos en formación
 
 Combino mi formación matemática con la programación y el análisis de datos para abordar problemas de forma estructurada y comunicar resultados con claridad. Soy estudiante de la Licenciatura en Ciencias de Datos y estoy orientando mi desarrollo profesional hacia la ciencia de datos aplicada.
 
